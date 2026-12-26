@@ -22,153 +22,244 @@
   code { background: #EDE9FE; padding: 1px 5px; border-radius: 5px; font-size: 14px; }
   hr { border: 0; border-top: 2px solid #DDD6FE; margin: 56px 0 8px; }
   a { color: #6C3FE8; }
+  .scroll { overflow-x: auto; }
+  .scroll table { min-width: 560px; }
+  .lang { margin: 0 0 24px; font-size: 14px; }
   footer { margin-top: 48px; color: #6B7280; font-size: 14px; }
 </style>
 </head>
 <body>
 
+<p class="lang" id="tr"><strong>Türkçe</strong> · <a href="#en">English</a></p>
+
 <h1>Boyaç — Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 21 Eylül 2026</p>
+<p class="date">Son güncelleme: 26 Aralık 2026</p>
 
-<p class="lead">Boyaç, çocuklar için bir boyama uygulamasıdır. Hesap açmanızı istemez, ad, adres,
-telefon, doğum tarihi gibi kimlik bilgilerini toplamaz. Boyamalar, profiller ve yıldızlar
-yalnızca cihazınızda saklanır. İnternete giden tek işlev Sihirli Boyama (yapay zeka ile sayfa
-üretimi) ve reklamlardır.</p>
+<p class="lead">Boyaç, her yaşa uygun bir boyama ve oyun uygulamasıdır. Hesap açmanızı istemez.
+Adresinizi, telefon numaranızı
+ya da doğum tarihinizi sormaz. Girdiğiniz ad ya da takma ad, boyamalarınız ve yıldızlarınız cihazınızda kalır. Boyama ve oyunlar internetsiz de çalışır. Reklamlar, kullanım ölçümü, satın almalar ve
+yeni sürüm denetimi için interneti kullanırız; hangi verinin nereye gittiği aşağıda yazılıdır.</p>
 
-<h2>1. Cihazda kalan veriler</h2>
-<p>Aşağıdakiler yalnızca telefonun kendi hafızasında tutulur, tarafımıza iletilmez:
-boyanmış resimler, galeri, profil adları, kazanılan yıldızlar, ayarlar ve dil tercihi.
-Uygulamayı silerseniz bu veriler de silinir.</p>
+<h2>1. Cihazınızda kalan veriler</h2>
+<p>Şunlar yalnızca cihazınızda tutulur, bize gönderilmez: girdiğiniz ad ya da takma
+ad, boyamalarınız ve taslaklarınız, galeri, yıldızlar, oyun ilerlemeniz, ayarlarınız ve uygulamadaki satın alma
+kaydı. Eski sürümlerde Sihirli Boyama ile ürettiğiniz sayfalar da cihazınızda durur.</p>
+<p>Uygulamayı silerseniz bunlar da cihazdan silinir. Cihaz yedeğinizde, fotoğraf albümünüzde ya da
+paylaştığınız yerlerde kalan kopyalar, sunucumuzdaki eski Sihirli Boyama kayıtları ve Google'daki veriler silinmez.
+Uygulama, resimlerinizi yalnızca siz paylaşırsanız dışarı gönderir.</p>
 
-<h2>2. Sihirli Boyama (yapay zeka)</h2>
-<p>Çocuk ne çizilmesini istediğini yazdığında bu metin, sunucumuz (Supabase Edge Function)
-üzerinden Google'ın Gemini modeline gönderilir ve karşılığında bir boyama sayfası üretilir.</p>
-<p>Güvenlik ve kötüye kullanımı önleme amacıyla her istek için şunları kaydediyoruz:
-yazılan metin, dil, isteğin sonucu (üretildi / uygun bulunmadı / anlaşılamadı) ve
-IP adresinin geri döndürülemez şifreli özeti. <strong>Ham IP adresi saklanmaz.</strong>
-Bu kayıtlar yalnızca uygunsuz isteklerin engellendiğini doğrulamak ve günlük istek sınırını
-uygulamak için kullanılır; reklam veya profilleme amacıyla kullanılmaz ve üçüncü taraflarla
-paylaşılmaz.</p>
-<p>Yazılan her istek, resim çizilmeden önce denetlenir. Çocuklara uygun olmayan istekler
-engellenir ve resme dönüştürülmez.</p>
+<h2>2. Kullanım ölçümü (Google Analytics for Firebase)</h2>
+<p>Uygulamanın ne kadar kullanıldığını anlamak için Google Analytics for Firebase kullanırız. Ölçüm, uygulama
+açılınca kendiliğinden başlar; uygulamada bunu kapatan bir seçenek yoktur. Google şu bilgileri alır: ilk açılış ve
+oturumlar, cihaz modeli, işletim sistemi ve
+uygulama sürümü, IP adresinden çıkarılan yaklaşık konum (ülke, şehir), uygulamaya özel rastgele bir kimlik ve
+iOS'ta geliştiriciye özel cihaz kimliği (IDFV). Reklam görüntüleme ve satın alma olayları da ölçülebilir.</p>
+<p>Bu ölçüm reklam kimliğinizi kullanmaz. Girdiğiniz adı ve boyamalarınızı Google Analytics'e göndermeyiz.
+<a href="https://policies.google.com/technologies/partner-sites">Google bu verileri nasıl kullanır?</a></p>
 
-<h2>3. Reklamlar</h2>
-<p>Uygulama Google AdMob reklamları gösterir.</p>
-<h3>Android (Google Play)</h3>
-<p>Uygulama, Google Play'in Aile Politikası kapsamındadır. Reklamlar çocuklara yönelik olarak
-işaretlenir: <strong>kişiselleştirilmiş reklam gösterilmez</strong>, reklam içeriği genel izleyici
-(G) seviyesiyle sınırlıdır ve uygulama <strong>reklam kimliğini (AD_ID) hiç talep etmez</strong>.</p>
-<h3>iOS (App Store)</h3>
-<p>iOS'ta sistem, izleme izni (App Tracking Transparency) sorar. İzin vermezseniz reklamlar
-kişiselleştirilmez; uygulamanın hiçbir özelliği kapanmaz. Avrupa Birliği'nde ayrıca Google'ın
-rıza formu (UMP) gösterilir.</p>
-<p>AdMob'un veri işleme uygulamaları:
-<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+<h2>3. Reklamlar (Google AdMob)</h2>
+<p>Uygulama Google AdMob reklamları gösterir. Reklamları göstermek, ölçmek ve kötüye kullanımı önlemek için Google
+cihaz kimliklerini, IP adresini ve ondan çıkarılan yaklaşık konumu, reklam görüntüleme ve dokunma bilgisini,
+çökme ve performans bilgisini toplayabilir. Uygulama açılırken Google'a, bulunduğunuz yerde reklam izni formu
+gerekip gerekmediğini de sorar.</p>
+<p>Uygunsuz bir reklam görürseniz bize yazın.</p>
+<h3>iPhone ve iPad</h3>
+<p>iOS sizden takip izni ister. <strong>İzin verirseniz</strong> Google reklam kimliğinizi (IDFA) alır ve
+reklamları ilgi alanlarınıza göre seçebilir. <strong>İzin vermezseniz</strong> reklam kimliğinizi alamaz ve
+kişiselleştirilmemiş reklamlar gösterilir; yukarıdaki diğer bilgileri yine toplayabilir. Hiçbir özellik kapanmaz. Kararınızı iOS'ta Ayarlar › Gizlilik ve Güvenlik › Takip bölümünden
+değiştirebilirsiniz.</p>
+<h3>Android</h3>
+<p>Kişiselleştirilmiş reklam gösterilmez, uygulama reklam kimliğini (AD_ID) istemez ve reklam içeriği genel
+izleyici (G) seviyesiyle sınırlıdır.</p>
 
 <h2>4. Satın almalar</h2>
-<p>Yıldız paketleri isteğe bağlıdır ve ödeme tamamen Apple App Store ya da Google Play üzerinden
-yapılır. Kart bilgilerinizi görmeyiz, saklamayız.</p>
+<p>Yıldız paketleri ve "Reklamsız Boyaç" isteğe bağlıdır; abonelik yoktur. "Reklamsız Boyaç" banner ve tam ekran
+geçiş reklamlarını kaldırır. Yıldız, ipucu ya da oyunda ek yardım kazandıran videolar isteğe bağlı olarak kalır; Google'ın reklam yazılımı çalışmaya
+devam eder.</p>
+<p>Ödemeyi Apple App Store ya da Google
+Play alır; kart bilgilerinizi görmeyiz ve saklamayız.</p>
 
-<h2>5. Fotoğraf ve galeri izni</h2>
-<p>Uygulama galerinizdeki fotoğraf ve videoları <strong>okumaz</strong>. Yalnızca siz "Galeriye
-Kaydet" dediğinizde, biten boyamayı kaydetmek için yazma izni ister.</p>
+<h2>5. Fotoğraf izni</h2>
+<p>Uygulama fotoğraflarınızı <strong>okumaz</strong>. Yalnızca siz bir boyamayı kaydetmek istediğinizde, resmi
+albümünüze eklemek için izin ister.</p>
 
-<h2>6. Toplanan verilerin özeti</h2>
-<table>
-  <tr><th>Veri</th><th>Amaç</th><th>Nereye gider</th><th>Saklama</th></tr>
-  <tr><td>Boyamalar, profiller, yıldızlar</td><td>Uygulamanın çalışması</td><td>Yalnızca cihaz</td><td>Uygulama silinene kadar</td></tr>
-  <tr><td>Yapay zeka istek metni</td><td>Sayfa üretimi, içerik güvenliği</td><td>Sunucumuz + Google Gemini</td><td>12 ay</td></tr>
-  <tr><td>IP adresi özeti</td><td>Günlük istek sınırı, kötüye kullanım önleme</td><td>Sunucumuz</td><td>12 ay</td></tr>
-  <tr><td>Reklam verileri</td><td>Reklam gösterimi</td><td>Google AdMob</td><td>Google'ın politikasına tabi</td></tr>
-</table>
+<h2>6. Bize yazdığınızda</h2>
+<p>E-posta gönderirseniz adresinizi ve mesajınızı yalnızca size cevap vermek ve sorunu çözmek için kullanırız.
+Uygulamadan başlatılan e-postalara uygulama sürümü ve cihazınızın türü (iOS ya da Android), eski bir sihirli sayfayı bildirirken de o sayfa
+için yazılmış metin eklenir;
+göndermeden önce görüp değiştirebilirsiniz.</p>
 
-<h2>7. Çocukların gizliliği</h2>
-<p>Boyaç, çocuklardan kişisel bilgi istemez ve toplamaz. Uygulama; COPPA, Google Play Aile
-Politikası ve App Store Kids kuralları gözetilerek hazırlanmıştır. Çocuklara yönelik
-davranışsal reklam yapılmaz. Çocuğunuza ait bir bilgiyi yanlışlıkla topladığımızı
-düşünüyorsanız aşağıdaki adresten bize yazın, sileriz.</p>
+<h2>7. Sihirli Boyama (yalnızca 1.5.1 ve önceki sürümler)</h2>
+<p>Yapay zekâ ile sayfa çizen Sihirli Boyama, <strong>1.6.0 sürümünden itibaren kapalıdır</strong>. 1.6.0 ve sonraki sürümler yapay
+zekâya ya da sunucumuza hiçbir metin göndermez.</p>
+<p>1.5.1 ya da daha eski bir sürüm kullanıyorsanız özellik çalışmaya devam edebilir. O sürümlerde "Sihirli Sayfa
+Oluştur" düğmesine bastığınızda yazdığınız metin, dil ve ayrıntı seçiminiz sunucumuza (Supabase) gider. Sunucumuz metni
+Google'ın Gemini yapay zekâsına gönderir: önce uygunluğu denetlenir, sonra sayfa çizilir. Google, metni ve çizilen resmi
+kötüye kullanımı önlemek için sınırlı bir süre saklayabilir. Bunu istemiyorsanız uygulamayı güncelleyin ya da bu
+özelliği kullanmayın. Bu alana kişisel bilgi yazmayın.</p>
+<p>Her istek için şunları kaydederiz: yazılan metin, dil, tarih ve saat, sonuç ve varsa nedeni, IP adresinden üretilen bir
+kod (hash). Aynı bağlantıdan gelen istekler aynı kodu alır; günlük sınırı böyle uygularız. IP adresinin kendisini bu
+kayıtlarda tutmayız; barındırma sağlayıcımız kısa süreli teknik kayıt tutabilir.</p>
+<p>Kayıtlar Supabase'in İrlanda'daki veri tabanında durur. Onları engellenen istekleri incelemek, günlük istek
+sınırını uygulamak ve hataları bulmak için kullanırız. Reklam için kullanmayız ve satmayız. En fazla 12 ay saklarız.</p>
 
-<h2>8. Verilerin silinmesi</h2>
-<p>Cihazdaki verileri uygulamayı silerek kaldırabilirsiniz. Yapay zeka istek kayıtlarının
-silinmesini istiyorsanız <a href="mailto:boyacapp@gmail.com">boyacapp@gmail.com</a> adresine
-yazmanız yeterlidir; talebinizi 30 gün içinde yerine getiririz.</p>
+<h2>8. Özet</h2>
+<div class="scroll"><table>
+  <tr><th>Veri</th><th>Neden</th><th>Nereye gider</th><th>Ne kadar kalır</th></tr>
+  <tr><td>Ad ya da takma ad, boyamalar, yıldızlar, oyun ilerlemesi</td><td>Uygulamanın çalışması</td><td>Yalnızca cihazınız</td><td>Uygulama silinene kadar</td></tr>
+  <tr><td>Sihirli Boyama'ya yazılan metin (1.5.1 ve öncesi)</td><td>Sayfa çizimi, içerik denetimi</td><td>Sunucumuz (Supabase) ve Google Gemini</td><td>Bizde en fazla 12 ay; Google'da kendi politikasına göre</td></tr>
+  <tr><td>IP adresinden üretilen kod (1.5.1 ve öncesi)</td><td>Günlük sınır, kötüye kullanımı önleme</td><td>Sunucumuz (Supabase)</td><td>En fazla 12 ay</td></tr>
+  <tr><td>Kullanım bilgisi, uygulamaya özel kimlik, IDFV, yaklaşık konum, cihaz bilgisi</td><td>Kullanım ölçümü</td><td>Google Analytics for Firebase</td><td>Google'ın politikasına göre</td></tr>
+  <tr><td>Reklam bilgisi, cihaz kimlikleri, yaklaşık konum, çökme ve performans bilgisi</td><td>Reklam gösterme ve ölçme</td><td>Google AdMob</td><td>Google'ın politikasına göre</td></tr>
+  <tr><td>Satın alma</td><td>Ürünü size vermek</td><td>Apple ya da Google</td><td>Mağazanın politikasına göre</td></tr>
+  <tr><td>E-posta adresiniz ve mesajınız</td><td>Size cevap vermek</td><td>E-posta kutumuz (Gmail)</td><td>Konu çözülene kadar; isterseniz sileriz</td></tr>
+</table></div>
+<p>Uygulama ayrıca yeni sürüm olup olmadığını mağazaya sorar. Bu istekte adınız ya da kimliğiniz gitmez; mağaza,
+her internet bağlantısında olduğu gibi IP adresinizi görür.</p>
 
-<h2>9. Değişiklikler</h2>
-<p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih yenilenir.</p>
+<h2>9. Çocuklar</h2>
+<p>Boyaç her yaşa uygundur ve genel izleyici için hazırlanmıştır. Çocuklardan bilerek kişisel
+bilgi istemeyiz. Çocuğunuzun bize kişisel bilgi gönderdiğini düşünüyorsanız yazın, sileriz.</p>
 
-<h2>10. İletişim</h2>
+<h2>10. Haklarınız ve verilerin silinmesi</h2>
+<p>Hakkınızda hangi verileri tuttuğumuzu sorabilir, düzeltilmesini ya da silinmesini isteyebilirsiniz.
+<a href="mailto:boyacapp@gmail.com">boyacapp@gmail.com</a> adresine yazın; 30 gün içinde cevap veririz.
+Sihirli Boyama kayıtlarında adınız olmadığı için, silinmesini istediğiniz isteğin yaklaşık tarihini, saatini ve
+metnini de yazın.</p>
+<p>Uygulamayı silip yeniden kurduğunuzda Google Analytics'in uygulamaya özel kimliği yenilenir. Verileriniz,
+kullandığımız hizmetler nedeniyle Türkiye dışında, örneğin Avrupa Birliği'nde ve ABD'de işlenebilir. Verilerinizi alan
+Google, Supabase ve Apple, kendi sözleşmeleri ve gizlilik politikaları gereği bu politikadakine eşdeğer bir koruma
+sağlamakla yükümlüdür.</p>
+<p>Verilerinizi, verdiğiniz izne (reklam takibi), istediğiniz hizmeti sunma gereğine (satın alma, eski sürümlerde Sihirli
+Boyama) ve meşru menfaatimize (kullanım
+ölçümü, kötüye kullanımı önleme) dayanarak işleriz. Cevabımızı yeterli bulmazsanız Kişisel Verileri Koruma Kurulu'na
+ya da ülkenizdeki veri koruma kurumuna şikâyette bulunabilirsiniz.</p>
+
+<h2>11. Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse bu sayfayı ve üstteki tarihi güncelleriz. Verilerinizden, Boyaç'ın App Store'da ve
+Google Play'de adı yazan geliştiricisi sorumludur.</p>
 <p><a href="mailto:boyacapp@gmail.com">boyacapp@gmail.com</a></p>
+<p>Hizmet sağlayıcılarımızın politikaları:
+<a href="https://policies.google.com/privacy">Google</a> ·
+<a href="https://supabase.com/privacy">Supabase</a> ·
+<a href="https://www.apple.com/legal/privacy/">Apple</a></p>
 
 <hr>
+<p class="lang" id="en"><a href="#tr">Türkçe</a> · <strong>English</strong></p>
 
 <h1>Boyaç — Privacy Policy</h1>
-<p class="date">Last updated: 21 September 2026</p>
+<p class="date">Last updated: 26 December 2026</p>
 
-<p class="lead">Boyaç is a coloring app for children. It does not ask you to create an account and
-does not collect identifying information such as names, addresses, phone numbers or dates of birth.
-Artwork, profiles and stars stay on your device. The only features that use the internet are Magic
-Coloring (AI page generation) and ads.</p>
+<p class="lead">Boyaç is a coloring and games app suitable for all ages. It does not ask you to create an account,
+and it does not ask for your address, phone number or date of birth. The name or nickname
+you enter, your artwork and your stars stay on your device. Coloring and the games also work offline. We use the internet
+for ads, usage measurement, purchases and checking for a new version; what goes where is explained
+below.</p>
 
-<h2>1. Data that stays on the device</h2>
-<p>Colored pictures, the gallery, profile names, stars, settings and language preference are stored
-only in the phone's own storage and are never sent to us. Deleting the app deletes them.</p>
+<h2>1. Data that stays on your device</h2>
+<p>These are kept only on your device and are not sent to us: the name or nickname you enter,
+artwork and drafts, the gallery, stars, game progress, settings and the app's own record of your purchases. Pages
+you made with Magic Coloring in earlier versions also stay on your device.</p>
+<p>Deleting the app removes them from the device. Copies in your device backup, in your photo library or
+where you shared them, the old Magic Coloring records on our server and data held by
+Google are not removed. The app sends your
+pictures out only when you share them.</p>
 
-<h2>2. Magic Coloring (AI)</h2>
-<p>When a child types what they want drawn, that text is sent through our server (a Supabase Edge
-Function) to Google's Gemini model, which returns a coloring page.</p>
-<p>For safety and abuse prevention we log, for each request: the text, the language, the outcome
-(generated / not suitable / not understood) and an irreversible hash of the IP address.
-<strong>The raw IP address is not stored.</strong> These logs are used only to verify that unsuitable
-requests are blocked and to enforce a daily request limit. They are not used for advertising or
-profiling and are not shared with third parties.</p>
-<p>Every request is checked before anything is drawn. Requests that are not suitable for children are
-blocked and never become a picture.</p>
+<h2>2. Usage measurement (Google Analytics for Firebase)</h2>
+<p>We use Google Analytics for Firebase to understand how much the app is used. Measurement starts by
+itself when the app opens, and the app has no setting to turn it off. Google receives: the first open and sessions, device model, operating system and app version, approximate location derived from
+the IP address (country, city), a random identifier specific to the app and, on iOS, a device identifier specific to
+the developer (IDFV). Ad views and purchases may also be measured.</p>
+<p>This measurement does not use your advertising identifier. We do not send the name you enter or your artwork to
+Google Analytics.
+<a href="https://policies.google.com/technologies/partner-sites">How does Google use this data?</a></p>
 
-<h2>3. Ads</h2>
-<p>The app shows Google AdMob ads.</p>
-<h3>Android (Google Play)</h3>
-<p>The app falls under Google Play's Families policy. Ads are tagged as child-directed:
-<strong>no personalized ads are shown</strong>, ad content is limited to the General (G) rating, and the
-app <strong>never requests the advertising ID (AD_ID)</strong>.</p>
-<h3>iOS (App Store)</h3>
-<p>On iOS the system asks for App Tracking Transparency permission. If you decline, ads are not
-personalized and no feature is disabled. In the European Union, Google's consent form (UMP) is also
-shown.</p>
-<p>AdMob data practices:
-<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+<h2>3. Ads (Google AdMob)</h2>
+<p>The app shows Google AdMob ads. To show and measure ads and to prevent abuse, Google may collect device
+identifiers, the IP address and the approximate location derived from it, ad views and taps, and crash and performance information.
+When it opens, the app also asks Google whether an ad consent form is needed where you are.</p>
+<p>If you see an unsuitable ad, please write to us.</p>
+<h3>iPhone and iPad</h3>
+<p>iOS asks for your permission to track. <strong>If you allow it</strong>, Google receives your advertising
+identifier (IDFA) and may choose ads based on your interests. <strong>If you do not</strong>, it does not receive
+that identifier and non-personalized ads are shown; it may still collect the other information listed above. No feature
+is disabled. You can change your choice in iOS under Settings › Privacy &amp; Security ›
+Tracking.</p>
+<h3>Android</h3>
+<p>No personalized ads are shown, the app does not request the advertising ID (AD_ID), and ad content is limited to
+the General (G) rating.</p>
 
 <h2>4. Purchases</h2>
-<p>Star packs are optional and payment is handled entirely by the Apple App Store or Google Play.
-We never see or store your card details.</p>
+<p>Star packs and "Reklamsız Boyaç" (Boyaç without ads) are optional; there is no subscription. "Reklamsız Boyaç"
+removes banners and full-screen ads between activities. Optional videos that give stars, hints or extra help in
+games stay available, and Google's ad software keeps running.</p>
+<p>Payment is handled by the
+Apple App Store or Google Play; we do not see or store your card details.</p>
 
-<h2>5. Photo and gallery permission</h2>
-<p>The app does <strong>not</strong> read photos or videos from your gallery. It asks for write access
-only when you tap "Save to gallery" to store a finished picture.</p>
+<h2>5. Photo permission</h2>
+<p>The app does <strong>not</strong> read your photos. It asks for permission only when you choose to save a picture,
+to add it to your library.</p>
 
-<h2>6. Summary of collected data</h2>
-<table>
-  <tr><th>Data</th><th>Purpose</th><th>Where it goes</th><th>Retention</th></tr>
-  <tr><td>Artwork, profiles, stars</td><td>Running the app</td><td>Device only</td><td>Until the app is deleted</td></tr>
-  <tr><td>AI request text</td><td>Page generation, content safety</td><td>Our server + Google Gemini</td><td>12 months</td></tr>
-  <tr><td>Hashed IP address</td><td>Daily limit, abuse prevention</td><td>Our server</td><td>12 months</td></tr>
-  <tr><td>Ad data</td><td>Serving ads</td><td>Google AdMob</td><td>Per Google's policy</td></tr>
-</table>
+<h2>6. When you write to us</h2>
+<p>If you send us an email, we use your address and message only to answer you and to solve the problem. Emails started
+from the app include the app version and your device type (iOS or Android) and, when you report an old
+magic page, the text that was typed for it; you can see and change this
+before sending.</p>
 
-<h2>7. Children's privacy</h2>
-<p>Boyaç does not request or collect personal information from children. The app is built with COPPA,
-the Google Play Families policy and App Store Kids requirements in mind. No behavioral advertising is
-directed at children. If you believe we have inadvertently collected information about your child,
-write to us at the address below and we will delete it.</p>
+<h2>7. Magic Coloring (version 1.5.1 and earlier only)</h2>
+<p>Magic Coloring, which drew pages with AI, is <strong>switched off from version 1.6.0</strong>. Version 1.6.0 and later send
+no text to an AI service or to our server.</p>
+<p>If you use version 1.5.1 or earlier, the feature may still work. In those versions, when you tap "Create Magic Page",
+your text, language and detail choice go to our server (Supabase). Our server sends the text to Google's Gemini AI: it is
+first checked for suitability and then drawn. Google may keep the text and the picture for a limited time to prevent
+abuse. If you do not want this, update the app or do not use this feature. Do not type personal details in this
+field.</p>
+<p>For each request we record: the text, the language, the date and time, the outcome and the reason for it if there is
+one, and a code (hash) made from the IP address. Requests from the same connection get the same code; this is how we apply
+the daily limit. We do not keep the IP address itself in these records; our hosting provider may keep short-term technical
+logs.</p>
+<p>The records are kept in Supabase's database in Ireland. We use them to review blocked requests, to apply the daily
+limit and to find errors. We do not use them for advertising and do not sell them. We keep them for up to 12 months.</p>
 
-<h2>8. Deleting data</h2>
-<p>Device data is removed by deleting the app. To have AI request logs deleted, email
-<a href="mailto:boyacapp@gmail.com">boyacapp@gmail.com</a>; we act on such requests within 30 days.</p>
+<h2>8. Summary</h2>
+<div class="scroll"><table>
+  <tr><th>Data</th><th>Why</th><th>Where it goes</th><th>How long</th></tr>
+  <tr><td>Name or nickname, artwork, stars, game progress</td><td>Running the app</td><td>Your device only</td><td>Until the app is deleted</td></tr>
+  <tr><td>Text typed for Magic Coloring (1.5.1 and earlier)</td><td>Drawing the page, content checks</td><td>Our server (Supabase) and Google Gemini</td><td>With us up to 12 months; at Google, per its policy</td></tr>
+  <tr><td>Code made from the IP address (1.5.1 and earlier)</td><td>Daily limit, preventing abuse</td><td>Our server (Supabase)</td><td>Up to 12 months</td></tr>
+  <tr><td>Usage data, app-specific identifier, IDFV, approximate location, device information</td><td>Usage measurement</td><td>Google Analytics for Firebase</td><td>Per Google's policy</td></tr>
+  <tr><td>Ad data, device identifiers, approximate location, crash and performance information</td><td>Showing and measuring ads</td><td>Google AdMob</td><td>Per Google's policy</td></tr>
+  <tr><td>Purchase</td><td>Giving you the product</td><td>Apple or Google</td><td>Per the store's policy</td></tr>
+  <tr><td>Your email address and message</td><td>Answering you</td><td>Our mailbox (Gmail)</td><td>Until the matter is solved; we delete it on request</td></tr>
+</table></div>
+<p>The app also asks the store whether a new version is available. This request does not contain your name or an
+identifier; as with any internet connection, the store sees your IP address.</p>
 
-<h2>9. Changes</h2>
-<p>If this policy changes, this page is updated and the date above is revised.</p>
+<h2>9. Children</h2>
+<p>Boyaç is suitable for all ages and is made for a general audience. We do not knowingly ask children
+for personal information. If you believe your child has sent us personal information, write to us and we will delete
+it.</p>
 
-<h2>10. Contact</h2>
+<h2>10. Your rights and deleting data</h2>
+<p>You can ask which data we hold about you and ask us to correct or delete it. Write to
+<a href="mailto:boyacapp@gmail.com">boyacapp@gmail.com</a>; we answer within 30 days. Magic Coloring records do not contain your
+name, so please include the approximate date, time and text of the request you want deleted.</p>
+<p>Deleting and reinstalling the app renews the app-specific identifier used by Google Analytics. Because of the
+services we use, your data may be processed outside Türkiye, for example in the European Union and the USA. Google,
+Supabase and Apple, which receive your data, are required by their own terms and privacy policies to give it protection
+equal to this policy.</p>
+<p>We process your data based on your permission (ad tracking), on the need to provide what you ask for (purchases and,
+in earlier versions, Magic Coloring) and on our legitimate interests (usage measurement, preventing abuse). If our answer does not satisfy you, you can complain to the Turkish
+Personal Data Protection Board or to the data protection authority in your country.</p>
+
+<h2>11. Changes and contact</h2>
+<p>If this policy changes, we update this page and the date above. The developer of Boyaç named on the App Store and
+Google Play is responsible for your data.</p>
 <p><a href="mailto:boyacapp@gmail.com">boyacapp@gmail.com</a></p>
+<p>Policies of our service providers:
+<a href="https://policies.google.com/privacy">Google</a> ·
+<a href="https://supabase.com/privacy">Supabase</a> ·
+<a href="https://www.apple.com/legal/privacy/">Apple</a></p>
 
 <footer>Boyaç · com.boyacapp.boyac</footer>
 
